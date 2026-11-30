@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "freeCodeCamp/freeCodeCamp",
+    "description": "Open source curriculum and community for learning to code.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "starred_at": "2025-03-14"
+  },
+  {
+    "repository": "microsoft/TypeScript",
+    "description": "TypeScript is a strongly typed programming language that builds on JavaScript.",
+    "url": "https://github.com/microsoft/TypeScript",
+    "starred_at": "2025-02-20"
+  },
+  {
+    "repository": "vercel/next.js",
+    "description": "The React framework for production.",
+    "url": "https://github.com/vercel/next.js",
+    "starred_at": "2025-01-08"
+  }
+]
